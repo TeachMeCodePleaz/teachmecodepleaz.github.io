@@ -1,0 +1,2018 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Arial, sans-serif">
+<style>g.panel{display:none}g.panel:target{display:inline}g.panel:target ~ #distribution{display:none}</style>
+<rect width="900" height="560" fill="white"/>
+<g class="panel" id="age">
+<svg x="0" y="0" width="900" height="560" viewBox="0,0,800,500">
+<text x="400" y="35" text-anchor="middle" style="font-size: 22px; font-weight: bold; font-family: sans-serif;">Behavioral Profile: Adult vs. Juvenile Squirrels</text>
+<text x="400" y="60" text-anchor="middle" style="font-size: 14px; fill: rgb(102, 102, 102);">(Percentage based on total actions observed per age group)</text>
+<g transform="translate(600, 80)">
+<g transform="translate(0, 0)" style="cursor: pointer;">
+<rect width="15" height="15" fill="#2b8cbe">
+</rect>
+<text x="20" y="12" style="font-size: 12px;">Adult</text>
+</g>
+<g transform="translate(80, 0)" style="cursor: pointer;">
+<rect width="15" height="15" fill="#f03b20">
+</rect>
+<text x="20" y="12" style="font-size: 12px;">Juvenile</text>
+</g>
+</g>
+<g transform="translate(120,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end" style="font-size: 12px;">
+<path class="domain" stroke="currentColor" d="M0,100V450">
+</path>
+<g class="tick" opacity="1" transform="translate(0,117.10526315789474)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Running</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,143.42105263157896)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Chasing</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,169.73684210526318)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Climbing</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,196.05263157894737)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Eating</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,222.3684210526316)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Foraging</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,248.6842105263158)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Kuks</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,275)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Quaas</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,301.3157894736842)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Moans</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,327.63157894736844)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Tail flags</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,353.94736842105266)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Tail twitches</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,380.2631578947369)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Approaches</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,406.5789473684211)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Indifferent</text>
+</g>
+<g class="tick" opacity="1" transform="translate(0,432.89473684210526)">
+<line stroke="currentColor" x2="0">
+</line>
+<text fill="currentColor" x="-3" dy="0.32em">Runs from</text>
+</g>
+</g>
+<g transform="translate(0,450)" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle">
+<path class="domain" stroke="currentColor" d="M120,6V0H750V6">
+</path>
+<g class="tick" opacity="1" transform="translate(120,0)">
+<line stroke="currentColor" y2="6">
+</line>
+<text fill="currentColor" y="9" dy="0.71em">0%</text>
+</g>
+<g class="tick" opacity="1" transform="translate(246,0)">
+<line stroke="currentColor" y2="6">
+</line>
+<text fill="currentColor" y="9" dy="0.71em">20%</text>
+</g>
+<g class="tick" opacity="1" transform="translate(372,0)">
+<line stroke="currentColor" y2="6">
+</line>
+<text fill="currentColor" y="9" dy="0.71em">40%</text>
+</g>
+<g class="tick" opacity="1" transform="translate(498,0)">
+<line stroke="currentColor" y2="6">
+</line>
+<text fill="currentColor" y="9" dy="0.71em">60%</text>
+</g>
+<g class="tick" opacity="1" transform="translate(624,0)">
+<line stroke="currentColor" y2="6">
+</line>
+<text fill="currentColor" y="9" dy="0.71em">80%</text>
+</g>
+<g class="tick" opacity="1" transform="translate(750,0)">
+<line stroke="currentColor" y2="6">
+</line>
+<text fill="currentColor" y="9" dy="0.71em">100%</text>
+</g>
+</g>
+<g>
+<g class="bar-group group-Adult" fill="#2b8cbe">
+<rect y="107.89473684210526" x="120" width="66.523061327927" height="18.42105263157895">
+</rect>
+<rect y="134.21052631578948" x="120" width="24.161175874303098" height="18.42105263157895">
+</rect>
+<rect y="160.5263157894737" x="120" width="59.17891535732389" height="18.42105263157895">
+</rect>
+<rect y="186.8421052631579" x="120" width="67.48099341104916" height="18.42105263157895">
+</rect>
+<rect y="213.1578947368421" x="120" width="135.49417131272173" height="18.42105263157895">
+</rect>
+<rect y="239.47368421052633" x="120" width="8.089204257475927" height="18.42105263157895">
+</rect>
+<rect y="265.7894736842105" x="120" width="4.257475924987318" height="18.42105263157895">
+</rect>
+<rect y="292.10526315789474" x="120" width="0.21287379624936875" height="18.42105263157895">
+</rect>
+<rect y="318.42105263157896" x="120" width="13.836796756208827" height="18.42105263157895">
+</rect>
+<rect y="344.7368421052632" x="120" width="39.06234161175874" height="18.42105263157895">
+</rect>
+<rect y="371.0526315789474" x="120" width="16.07197161682717" height="18.42105263157895">
+</rect>
+<rect y="397.3684210526316" x="120" width="134.85554992397363" height="18.42105263157895">
+</rect>
+<rect y="423.6842105263158" x="120" width="60.775468829194125" height="18.42105263157895">
+</rect>
+</g>
+<g class="bar-group group-Juvenile" fill="#f03b20">
+<rect y="107.89473684210526" x="186.523061327927" width="67.70642201834866" height="18.42105263157895">
+</rect>
+<rect y="134.21052631578948" x="144.1611758743031" width="31.376146788990837" height="18.42105263157895">
+</rect>
+<rect y="160.5263157894737" x="179.1789153573239" width="71.00917431192659" height="18.42105263157895">
+</rect>
+<rect y="186.8421052631579" x="187.48099341104916" width="80.09174311926608" height="18.42105263157895">
+</rect>
+<rect y="213.1578947368421" x="255.49417131272173" width="97.4311926605505" height="18.42105263157895">
+</rect>
+<rect y="239.47368421052633" x="128.08920425747593" width="11.55963302752292" height="18.42105263157895">
+</rect>
+<rect y="265.7894736842105" x="124.25747592498732" width="4.128440366972484" height="18.42105263157895">
+</rect>
+<rect y="292.10526315789474" x="120.21287379624937" width="0" height="18.42105263157895">
+</rect>
+<rect y="318.42105263157896" x="133.83679675620883" width="15.688073394495405" height="18.42105263157895">
+</rect>
+<rect y="344.7368421052632" x="159.06234161175874" width="47.06422018348624" height="18.42105263157895">
+</rect>
+<rect y="371.0526315789474" x="136.07197161682717" width="18.165137614678883" height="18.42105263157895">
+</rect>
+<rect y="397.3684210526316" x="254.85554992397363" width="118.89908256880733" height="18.42105263157895">
+</rect>
+<rect y="423.6842105263158" x="180.77546882919412" width="66.88073394495413" height="18.42105263157895">
+</rect>
+</g>
+</g>
+</svg>
+</g>
+<g class="panel" id="regions">
+<svg x="0" y="0" width="465" height="560" viewBox="0,0,760,980">
+<g>
+<rect x="583.198878068931" y="178.04577788237958" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="502.4298796878126" y="272.2700081714164" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="617.3758783335828" y="216.3476564955916" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="526.8543496042566" y="254.3426617049085" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="645.3738553186466" y="230.86912022189216" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="416.30873948772654" y="223.23184978532984" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="525.2966206773817" y="274.0584355890499" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="632.9459619207553" y="148.9513060158145" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="354.72188026150945" y="312.6884565477472" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="566.5628508307186" y="283.12024965598243" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="417.4713907002493" y="313.0404591091268" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="532.6410376419258" y="127.86152697826307" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="532.9102413182953" y="242.11607057469584" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="488.870562109545" y="183.84488250615414" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="531.8247479013842" y="69.33216075149822" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="543.6068709000367" y="100.11298346135148" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="458.3035997914035" y="231.3975428749012" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="621.4487559745248" y="172.04416715831144" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="453.4176975491287" y="167.97643967876317" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="477.83469030965256" y="255.84815392112273" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="625.4600362408962" y="77.7002009488908" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="571.6752203328739" y="300.8749798790339" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="571.928313851433" y="49.76505243842612" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="591.7292351426379" y="73.06551339751648" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="605.1930526091678" y="162.1681977430873" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="544.7442279626405" y="53.15986918074016" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="465.4323738866087" y="148.14671222848554" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="405.1389908106461" y="246.43601589137768" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="670.5998366973494" y="93.43598889631767" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="536.5464864562933" y="156.51333858552255" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="566.5118352921045" y="165.59443128611645" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="464.2242826208558" y="176.79186409146206" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="580.7934849156192" y="93.44477815095547" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="507.15170403516754" y="112.13157469803608" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="691.4229915878005" y="155.36584871826005" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="517.5760004276286" y="63.0896383244299" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="527.1958114119326" y="45.18446129377536" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="545.3598142044164" y="201.95887998237924" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="517.3396657767963" y="194.6075285290593" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="577.3575767941477" y="149.3537461526954" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="567.9579330821196" y="271.36824666280495" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="544.8887617523229" y="287.49473555177616" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="662.0740067542879" y="159.33128279146354" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="500.3105506930611" y="82.58118978839657" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="457.2860664193796" y="244.20191873741376" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="466.8480811879559" y="273.9252164336487" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="596.5367434883265" y="105.64222045862843" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="696.8603573324643" y="94.33063530629617" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="494.7412445675882" y="101.41481544204913" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="569.9230542276315" y="194.07177700388468" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="428.99235701468365" y="234.66544167500507" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="523.3391184269492" y="86.28711175266488" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="552.842956593836" y="134.88886007744128" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="638.3521083672895" y="201.87446324380932" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="510.4409896565944" y="303.78981244068234" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="407.2412719281487" y="274.4666352562994" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="608.5742136050259" y="293.0528906067213" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="518.9369223511989" y="144.66432509209875" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="452.6202446386445" y="221.058477224849" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="651.1718632079702" y="209.28575935898618" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="614.0786529763898" y="183.80656415697908" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="498.62133783396115" y="135.22126545970093" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="610.6903237212042" y="270.4992482591642" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="556.964758214312" y="192.57423033658614" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="613.1823555738786" y="145.49028733470487" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="474.3917497394734" y="313.224703937203" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="567.0360619330378" y="64.78996481624552" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="401.75187925422836" y="292.2795651884174" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="505.51542810792773" y="212.84570657878152" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="497.34270915458677" y="243.56795764155692" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="514.9197326725558" y="251.6851465696775" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="559.3813695923391" y="85.44620090236191" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="460.0852469057339" y="310.2537065362606" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="509.34419164523104" y="164.0513967976962" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="644.0421431506325" y="130.67142051554634" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="596.3486683755391" y="260.9863094307593" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="645.0471696173167" y="79.4997493967806" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="703.7258932737105" y="131.26366034711026" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="486.77727285412044" y="149.38160835032946" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="491.7097291012893" y="290.3135210651249" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="605.2005292373858" y="62.378955183430364" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="528.5704667901598" y="179.1916967924848" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="552.6324438573874" y="34.06640891839803" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="617.5453988090592" y="80.47609358036112" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="387.0942997104688" y="263.3539205605437" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="607.1670424762901" y="206.53411820581331" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="713" y="111.94943685792546" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="567.3693524585027" y="114.66691946951696" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="529.2623609658284" y="230.4861678922803" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="557.1969635576266" y="208.25569995709844" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="660.5688378624026" y="194.23012529417952" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="430.6490252166153" y="275.7665811038973" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="585.9974357068257" y="232.01515889403177" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="535.7224706771879" y="33" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="465.2609668421699" y="188.17794006071077" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="426.2154160488214" y="199.0756726260708" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="422.4144633494209" y="251.3006918413161" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="473.9785087337999" y="126.89265827948861" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="437.49896670377865" y="183.0313906190242" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="621.2758748435783" y="236.92816017639188" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="665.0227518376432" y="109.60768531982096" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="673.6589718405338" y="151.51502943305763" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="674.7170571338942" y="168.30947944441462" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="439.97528501354446" y="257.23851327794273" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="378.07995092851644" y="279.47659484551025" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="641.4894909875076" y="88.1457129692475" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="627.9827426016698" y="243.82825049338322" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="484.4396712892794" y="201.54601739647003" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="589.2018812821229" y="124.43911116370214" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="579.1292677459961" y="246.980699321446" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="627.1113554373871" y="116.60327684412017" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="640.2789361108702" y="186.0215451892795" width="14" height="14" rx="2" fill="#08519C" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="496.9978882043739" y="311.4821906795915" width="14" height="14" rx="2" fill="#8C2D04" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="293.79026632148054" y="457.50483736368506" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="261.44934238402135" y="650.011405646161" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="325.0947409258718" y="476.5762621075208" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="285.1229039813811" y="484.22592405887957" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="394.99442712599546" y="486.4151555375701" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="254.7612624239802" y="576.385852015368" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="274.99404172494656" y="635.6377903003144" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="330.29277007970825" y="585.2786798461731" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="386.99960792231155" y="634.9606233771094" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="327.4883990039556" y="368.09776505899333" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="285.8325561023698" y="616.7010481336999" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="542.917978532126" y="370.2714207529361" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="261.95604645036013" y="552.8667453320403" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="180.26363852354666" y="652.5997101060599" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="232.5549638442094" y="517.500461502867" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="551.297044096573" y="320.7797639190031" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="320.27332510297526" y="576.1675451658242" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="310.9942602687507" y="519.227391407786" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="294.74866231480934" y="641.8733616814709" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="305.20384971450795" y="628.2361777325407" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="304.39010969479114" y="598.6985043876637" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="543.0960040579539" y="354.7459661234739" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="347.5007084538198" y="435.7784402742188" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="341.86322137744736" y="616.6451397557661" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="399.51029312810067" y="324.3781397955458" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="289.2090632588885" y="434.89816158625166" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="296.8337848318123" y="508.6310846793741" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="327.95854334094724" y="635.1099481629304" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="305.45423322148537" y="444.3059718179313" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="405.65802241569844" y="521.0219660247636" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="335.64114485895396" y="407.8904308533946" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="377.41277728747764" y="651.9093150649943" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="275.18246245484477" y="504.6512771711117" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="240.74472613381664" y="646.802718929118" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="337.3552561303913" y="481.4324875280569" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="333.3069297970051" y="351.02043125923194" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="367.93835899817867" y="579.2082610582437" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="264.43822935670516" y="605.8933304554995" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="376.2200258324161" y="524.5377371188724" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="406.8212406413086" y="470.28116751890553" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="172.71920609674584" y="612.2472259239813" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="226.4415578377245" y="643.5010195183025" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="282.09081479593675" y="535.9404675970421" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="376.19130593503684" y="608.5909224968708" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="357.86770477125407" y="649.3248229687001" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="333.06023687657046" y="451.0465709536866" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="274.3592873054786" y="586.9545844311967" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="250.93682490200956" y="624.679799479057" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="355.82748227238346" y="458.58151943557965" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="192.09393652997943" y="588.4235346682833" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="508.5155601560689" y="435.0709961062847" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="593.4144229808775" y="316.1956535744436" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="356.95801903312326" y="433.85036675921845" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="260.2881075385633" y="471.1105016220793" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="207.36649927740348" y="569.0926890408041" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="325.40585366169694" y="611.405308766798" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="394.28303775546345" y="564.7781936961851" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="170.25649482018497" y="633.3308294815281" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="369.74419287678785" y="548.5749249990198" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="315.4625667748544" y="494.90258348520837" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="430.8727356594228" y="329.01718824231267" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="374.2858614279824" y="502.6847144486351" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="347.9287136635373" y="325.23344277786987" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="306.47797060514034" y="534.5908140192932" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="525.7926369288421" y="412.7316073497386" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="212.35848994856457" y="558.3234474870782" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="466.19714209271785" y="510.2929733574257" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="217.2608132369126" y="578.5218175332058" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="406.2081064480653" y="607.2723070284546" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="331.4974711548918" y="517.7031009406913" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="389.1119663956926" y="508.7336663770461" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="538.9974986096702" y="314.79178670992167" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="419.1587254021203" y="496.78484400379466" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="182.84667095999993" y="627.5743466894759" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="438.36721631985705" y="323.03674838061437" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="382.72354452156725" y="551.3521522606569" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="312.1341006477951" y="389.3194148723744" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="343.44693420858897" y="565.5091733459259" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="365.9492537668464" y="635.9175127808905" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="387.63653671110256" y="445.4249767861614" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="246.22274245203837" y="588.0627348396235" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="235.44099278495702" y="556.2243677108729" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="239.46857007774247" y="614.0046778169639" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="431.74995712107784" y="523.0494263372124" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="206.46302485234207" y="595.3176605881902" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="392.26689949134976" y="597.0459121204265" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="353.27812400355305" y="344.80550487443827" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="532.1430681548275" y="402.6823475308698" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="574.5918984669908" y="334.85946247256396" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="227.42396478102674" y="534.4947622407293" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="561.1793155962587" y="344.5644375911313" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="283.36390787759296" y="564.5558866122556" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="275.34367003214356" y="447.65827850162975" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="341.1150436259997" y="537.6317738268697" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="318.61313555124286" y="426.16053758439" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="390.97239322482596" y="529.8795936987938" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="354.3302277918661" y="599.1474010913321" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="397.3129750740868" y="615.4215389019225" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="246.52644247459807" y="548.0341951841934" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="501.4149378579396" y="457.03175617274763" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="438.93206435136227" y="511.25301401104196" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="258.5002190159266" y="486.2033045640026" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="297.9468670275915" y="414.77344954079837" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="476.68384330788103" y="497.6301068467178" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="367.3289908762678" y="461.18953828352926" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="381.33180204553764" y="314.19541296873575" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="490.9611021746266" y="473.4680007211221" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="462.09649560236716" y="499.0715536880514" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="318.4194845747601" y="540.2499335338662" width="14" height="14" rx="2" fill="#D95F0E" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="366.15628310874774" y="322.46702225608055" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="549.520488045218" y="351.26489771421984" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="341.4334527694875" y="364.9684683747355" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="358.932322298524" y="524.6496306426782" width="14" height="14" rx="2" fill="#3182BD" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="171.22305124695586" y="658.9188052215222" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="307.247983646988" y="730.3704047910364" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="221.2279072380929" y="685.8039945545135" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="122.32884294261041" y="788.8122063755651" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="257.3055854608408" y="810.8920533628326" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="336.40350325640065" y="716.1042479850638" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="190.3701282077659" y="776.6589250896762" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="134.59264012259285" y="673.5065999560467" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="269.639588411771" y="795.8104877396332" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="324.5353160762575" y="685.725846851535" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="55.26967639904555" y="845.9198164767683" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="140.33819066114137" y="858.363865578966" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="222.47012217103963" y="824.3067908150996" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="264.9232389327305" y="833.8638244235722" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="131.08941213309527" y="715.9360447702813" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="50.72569301371293" y="816.758169447883" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="160.9442007610199" y="820.8292796427339" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="185.18533274258476" y="831.7093081547982" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="281.3397415372022" y="662.8773512006146" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="251.55482962772055" y="741.1182330434325" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="75.09023983392788" y="774.9264345747703" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="210.48331663488716" y="790.83843754912" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="229.09309329582146" y="800.4975425573441" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="116.18113168483404" y="736.9851238278441" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="73.74922059633751" y="830.827800827234" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="159.1363784385642" y="687.5009265613435" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="153.1786048960677" y="889.8369236997778" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="284.5542745633314" y="727.9341367070089" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="96.72034896773354" y="736.6157010584405" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="112.45097517517709" y="848.569511247522" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="202.16796372822984" y="811.9697547071385" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="235.3510593969399" y="749.6480581116156" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="129.0741330197543" y="831.9997808207037" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="242.9980788132881" y="826.3967400779981" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="253.0785820576508" y="764.4182579297309" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="142.30260350101975" y="809.684100536754" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="262.51921051495077" y="741.8835742906933" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="194.97512980090414" y="865.0093857324488" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="275.29283190123294" y="693.5347489431516" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="179.5904304943508" y="879.0424606414922" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="318.6606693576338" y="661.8502279444298" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="253.39248683216823" y="860.5384700735552" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="149.39375843476142" y="792.9050495378642" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="244.42591490178003" y="677.4483148295004" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="117.95413344336905" y="716.6286728384007" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="100.46055628473906" y="867.1919852506101" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="211.94330685262048" y="655.1548847863634" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="218.43480120782877" y="769.7256560138691" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="199.60125365880677" y="914.1755857872315" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="149.16197390766462" y="842.2939688438026" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="142.7277191070396" y="706.55123205933" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="159.12278035914142" y="733.2511113293498" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="119.12860424641424" y="765.3610022080213" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="88.63382481961563" y="840.9268663538134" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="172.50081096815805" y="695.8398817152558" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="47.19492473624168" y="861.1676974640777" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="125.20900747359525" y="695.5641137777382" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="86.3018688362742" y="758.5620809022802" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="121.07152673934115" y="878.8608477482126" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="79.24521026805918" y="812.9351514079057" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="168.2691114604961" y="850.5771874706086" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="164.65114904883276" y="922.338183662336" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="225.19930973814013" y="904.587910611393" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="293.16772895793554" y="699.9226990947661" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="311.8313561424561" y="758.330657281301" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="364.7242111845942" y="673.7200667199559" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="186.27274150475182" y="931.3387898068605" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="239.46332820674166" y="694.372063790312" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="230.35709637403903" y="667.1258101324145" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="263.79518553115906" y="709.7638914525711" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="194.68848289612424" y="757.5275466734836" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="75.49289393308895" y="860.7915033182863" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="234.52756796315157" y="886.025330912177" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="292.5575942227409" y="755.4912839004095" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="315.50315139937385" y="741.9939228396939" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="91.65475383849045" y="885.9815754711707" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="65.74627966672102" y="869.7537057620638" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="274.4015055406602" y="819.7552629132767" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="343.58750373270067" y="666.9872165415596" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="286.7228352172514" y="799.1599738607205" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="60.53301418014412" y="791.9387580713235" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="317.65799638955764" y="703.4668588235081" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="163.9560313023464" y="720.7129627461933" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="355.8100876075356" y="696.4967277880969" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="180.6122897862719" y="729.8288117284354" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="164.43798568101016" y="754.5721724774027" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="241.7967610401655" y="770.2602892498523" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="108.14933816009952" y="818.9197396851123" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="146.53916631206732" y="663.8537017629099" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="196.94336723153205" y="842.7919059474643" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="161.99846279130674" y="874.7006379152645" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="33" y="853.2619107741622" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="297.7136237335652" y="782.516662176164" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="128.48338592238517" y="905.2635785834944" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="209.36529540205186" y="898.0272154171317" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="34.20209632769329" y="838.8589154625714" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="212.20552112636406" y="735.845324584816" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="308.0315418252677" y="678.8298814316436" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="280.6485950520818" y="776.2254761767633" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="186.6731986781324" y="739.3761861337014" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="211.24074744597647" y="880.8625433231805" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="214.73200331129055" y="920.7449891157103" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="203.02648922478517" y="701.1941464360318" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="180.5967916100629" y="670.8530983053096" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="110.38079631679466" y="896.5755413746747" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="125.97075338544141" y="774.6859727349616" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="138.01629039695712" y="761.8100184037651" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="100.97525009098328" y="787.5676355475057" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="166.3334256160892" y="901.6946048844036" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="171.04467743930877" y="803.9888007785771" width="14" height="14" rx="2" fill="#FDAE6B" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="201.78618405349468" y="933" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="215.6077059006859" y="854.5077627091291" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+<rect x="228.6206646275567" y="723.1760753570162" width="14" height="14" rx="2" fill="#9ECAE1" stroke="#ffffff" stroke-width="1">
+</rect>
+</g>
+<g>
+<g transform="translate(672.805395345694,153.72958135926424)">
+<rect x="-60" y="-30" width="145" height="58" rx="8" fill="white" opacity="0.88" stroke="#cccccc">
+</rect>
+<text x="-50" y="-12" font-size="12" font-weight="700" fill="#333">North-East</text>
+<text x="-50" y="5" font-size="11" fill="#1f4e79">1. Foraging (45%)</text>
+<text x="-50" y="20" font-size="11" fill="#4c7a52">2. Running (28%)</text>
+</g>
+<g transform="translate(409.5084551427413,197.01647005785108)">
+<rect x="-60" y="-30" width="145" height="58" rx="8" fill="white" opacity="0.88" stroke="#cccccc">
+</rect>
+<text x="-50" y="-12" font-size="12" font-weight="700" fill="#333">North-West</text>
+<text x="-50" y="5" font-size="11" fill="#1f4e79">1. Foraging (51%)</text>
+<text x="-50" y="20" font-size="11" fill="#4c7a52">2. Running (26%)</text>
+</g>
+<g transform="translate(189.2280389390811,550.2357261069552)">
+<rect x="-60" y="-30" width="145" height="58" rx="8" fill="white" opacity="0.88" stroke="#cccccc">
+</rect>
+<text x="-50" y="-12" font-size="12" font-weight="700" fill="#333">Middle-West</text>
+<text x="-50" y="5" font-size="11" fill="#1f4e79">1. Foraging (49%)</text>
+<text x="-50" y="20" font-size="11" fill="#4c7a52">2. Eating (24%)</text>
+</g>
+<g transform="translate(492.57535524430887,479.322682067727)">
+<rect x="-60" y="-30" width="145" height="58" rx="8" fill="white" opacity="0.88" stroke="#cccccc">
+</rect>
+<text x="-50" y="-12" font-size="12" font-weight="700" fill="#333">Middle-East</text>
+<text x="-50" y="5" font-size="11" fill="#1f4e79">1. Foraging (42%)</text>
+<text x="-50" y="20" font-size="11" fill="#4c7a52">2. Climbing (33%)</text>
+</g>
+<g transform="translate(51.54633019689791,833.333041564009)">
+<rect x="-60" y="-30" width="145" height="58" rx="8" fill="white" opacity="0.88" stroke="#cccccc">
+</rect>
+<text x="-50" y="-12" font-size="12" font-weight="700" fill="#333">South-West</text>
+<text x="-50" y="5" font-size="11" fill="#1f4e79">1. Foraging (47%)</text>
+<text x="-50" y="20" font-size="11" fill="#4c7a52">2. Eating (27%)</text>
+</g>
+<g transform="translate(321.6732729445964,804.4849406542538)">
+<rect x="-60" y="-30" width="145" height="58" rx="8" fill="white" opacity="0.88" stroke="#cccccc">
+</rect>
+<text x="-50" y="-12" font-size="12" font-weight="700" fill="#333">South-East</text>
+<text x="-50" y="5" font-size="11" fill="#1f4e79">1. Foraging (48%)</text>
+<text x="-50" y="20" font-size="11" fill="#4c7a52">2. Eating (29%)</text>
+</g>
+</g>
+<text x="380" y="24" text-anchor="middle" font-size="24" font-weight="700">Top 2 Squirrel Activities by Park Region</text>
+</svg>
+<svg x="477" y="0" width="423" height="560" viewBox="0 0 520 720">
+<text x="260" y="22" text-anchor="middle" font-size="18" font-weight="bold">Squirrel Sightings by Hectare</text>
+<g>
+<rect x="397.19335869368865" y="131.3669037804117" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>37F: 4 sightings</title>
+</rect>
+<rect x="201.41694486453096" y="336.3035474000357" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>21B: 12 sightings</title>
+</rect>
+<rect x="118.50382878470543" y="484.0071238291162" width="10" height="10" fill="rgb(145, 194, 222)" stroke="#ffffff">
+<title>11B: 13 sightings</title>
+</rect>
+<rect x="342.55550684763796" y="200.46467265903868" width="10" height="10" fill="rgb(9, 64, 131)" stroke="#ffffff">
+<title>32E: 30 sightings</title>
+</rect>
+<rect x="179.53926102448503" y="477.4750308071848" width="10" height="10" fill="rgb(34, 113, 180)" stroke="#ffffff">
+<title>13E: 24 sightings</title>
+</rect>
+<rect x="210.5206948200213" y="536.4049635134268" width="10" height="10" fill="rgb(145, 194, 222)" stroke="#ffffff">
+<title>11H: 13 sightings</title>
+</rect>
+<rect x="420.31309416683536" y="159.45494809676717" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>36H: 4 sightings</title>
+</rect>
+<rect x="359.07794237935" y="187.31795191693288" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>33F: 8 sightings</title>
+</rect>
+<rect x="222.59350121456035" y="350.28925887884856" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>21C: 6 sightings</title>
+</rect>
+<rect x="152.3306431316511" y="503.7229293399765" width="10" height="10" fill="rgb(145, 194, 222)" stroke="#ffffff">
+<title>11D: 13 sightings</title>
+</rect>
+<rect x="195.5537291638755" y="355.8990109765117" width="10" height="10" fill="rgb(145, 194, 222)" stroke="#ffffff">
+<title>20B: 13 sightings</title>
+</rect>
+<rect x="269.8785830558205" y="357.50444739421806" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>22F: 15 sightings</title>
+</rect>
+<rect x="439.25290212731977" y="170.10402149605426" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>36I: 21 sightings</title>
+</rect>
+<rect x="85.42833493176587" y="579.2622846754144" width="10" height="10" fill="rgb(67, 145, 198)" stroke="#ffffff">
+<title>05C: 20 sightings</title>
+</rect>
+<rect x="176.73613134115703" y="595.4541724660772" width="10" height="10" fill="rgb(21, 97, 168)" stroke="#ffffff">
+<title>07H: 26 sightings</title>
+</rect>
+<rect x="175.0149716397513" y="423.4829581446032" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>16C: 7 sightings</title>
+</rect>
+<rect x="188.7018517551109" y="466.9343795535638" width="10" height="10" fill="rgb(12, 81, 152)" stroke="#ffffff">
+<title>14E: 28 sightings</title>
+</rect>
+<rect x="284.29708847699146" y="164.50335650924188" width="10" height="10" fill="rgb(132, 188, 219)" stroke="#ffffff">
+<title>32A: 14 sightings</title>
+</rect>
+<rect x="226.10981505392027" y="430.0043652205269" width="10" height="10" fill="rgb(145, 194, 222)" stroke="#ffffff">
+<title>17F: 13 sightings</title>
+</rect>
+<rect x="264.47032300626955" y="466.4377904765468" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>16I: 4 sightings</title>
+</rect>
+<rect x="230.24354632050637" y="525.9431151890468" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>12I: 1 sightings</title>
+</rect>
+<rect x="358.0241845758759" y="201.7761860986366" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>32F: 15 sightings</title>
+</rect>
+<rect x="224.21274050267584" y="270.73836104326176" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>25A: 6 sightings</title>
+</rect>
+<rect x="196.03378795160305" y="453.0474352980467" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>15E: 15 sightings</title>
+</rect>
+<rect x="430.8457977699227" y="110.03095774493065" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>39G: 9 sightings</title>
+</rect>
+<rect x="369.9445148893794" y="272.3323752188198" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>29I: 1 sightings</title>
+</rect>
+<rect x="131.45626319937105" y="570.3498783990958" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>07E: 11 sightings</title>
+</rect>
+<rect x="179.88203142230245" y="406.23561324349623" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>17C: 5 sightings</title>
+</rect>
+<rect x="93.72443302410693" y="494.70483996776755" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>10A: 8 sightings</title>
+</rect>
+<rect x="242.6353895886682" y="230.10486813501458" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>28A: 6 sightings</title>
+</rect>
+<rect x="124.61952017769332" y="479.37312074444395" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>12B: 3 sightings</title>
+</rect>
+<rect x="159.9930637769652" y="380.3003384354357" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>18A: 3 sightings</title>
+</rect>
+<rect x="385.93957556195676" y="208.42151641438707" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>33H: 2 sightings</title>
+</rect>
+<rect x="285.08358782663925" y="230.36300334669298" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>29C: 8 sightings</title>
+</rect>
+<rect x="362.9924666401263" y="94.56511978405959" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>38C: 21 sightings</title>
+</rect>
+<rect x="375.6127063006229" y="236.03849354060225" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>31H: 5 sightings</title>
+</rect>
+<rect x="185.0797215726686" y="584.3943576757309" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>08H: 15 sightings</title>
+</rect>
+<rect x="363.17457500943516" y="178.3517850881103" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>34F: 2 sightings</title>
+</rect>
+<rect x="222.21506675746832" y="503.665621024459" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>13H: 10 sightings</title>
+</rect>
+<rect x="333.38302730939813" y="135.61958050451304" width="10" height="10" fill="rgb(132, 188, 219)" stroke="#ffffff">
+<title>35C: 14 sightings</title>
+</rect>
+<rect x="219.33195521671857" y="423.32286645493775" width="10" height="10" fill="rgb(132, 188, 219)" stroke="#ffffff">
+<title>17E: 14 sightings</title>
+</rect>
+<rect x="40.06478109347199" y="621.1411987496301" width="10" height="10" fill="rgb(97, 167, 210)" stroke="#ffffff">
+<title>02B: 17 sightings</title>
+</rect>
+<rect x="213.0549407700372" y="381.56675369904303" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>19D: 5 sightings</title>
+</rect>
+<rect x="362.4402706391716" y="51.6435845510987" width="10" height="10" fill="rgb(97, 167, 210)" stroke="#ffffff">
+<title>40B: 17 sightings</title>
+</rect>
+<rect x="97.61112897665446" y="630.2668347579084" width="10" height="10" fill="rgb(97, 167, 210)" stroke="#ffffff">
+<title>03E: 17 sightings</title>
+</rect>
+<rect x="370.41053031473075" y="74.21618787165775" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>39C: 8 sightings</title>
+</rect>
+<rect x="153.1709649980562" y="605.2916465977396" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>06G: 10 sightings</title>
+</rect>
+<rect x="202.06527156590047" y="471.50713189974533" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>14F: 15 sightings</title>
+</rect>
+<rect x="181.8892498662589" y="612.3001379106196" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>06I: 8 sightings</title>
+</rect>
+<rect x="209.13789833628482" y="461.5065303371965" width="10" height="10" fill="rgb(97, 167, 210)" stroke="#ffffff">
+<title>15F: 17 sightings</title>
+</rect>
+<rect x="91.35460232532914" y="525.8197661648729" width="10" height="10" fill="rgb(87, 160, 206)" stroke="#ffffff">
+<title>08B: 18 sightings</title>
+</rect>
+<rect x="36.99090997986463" y="599.7559909284474" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>03A: 11 sightings</title>
+</rect>
+<rect x="111.55048875010172" y="602.7414717380049" width="10" height="10" fill="rgb(109, 174, 213)" stroke="#ffffff">
+<title>05E: 16 sightings</title>
+</rect>
+<rect x="127.94890156116026" y="610.7201593135187" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>05F: 12 sightings</title>
+</rect>
+<rect x="208.5874271464764" y="439.84556988428665" width="10" height="10" fill="rgb(67, 145, 198)" stroke="#ffffff">
+<title>16E: 20 sightings</title>
+</rect>
+<rect x="192.9945310398721" y="486.91005754711745" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>13F: 9 sightings</title>
+</rect>
+<rect x="370.0649439215571" y="260.94704182388085" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>29H: 2 sightings</title>
+</rect>
+<rect x="237.7504792481722" y="320.3708562010937" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>23C: 5 sightings</title>
+</rect>
+<rect x="312.7053763294788" y="170.49153144159422" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>33C: 6 sightings</title>
+</rect>
+<rect x="423.0682761004138" y="126.96572258276171" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>38G: 11 sightings</title>
+</rect>
+<rect x="233.93688504944964" y="453.00643582089504" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>16G: 6 sightings</title>
+</rect>
+<rect x="309.40020716558706" y="123.98272243109298" width="10" height="10" fill="rgb(67, 145, 198)" stroke="#ffffff">
+<title>35A: 20 sightings</title>
+</rect>
+<rect x="272.9334335866564" y="238.67730251673353" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>28C: 4 sightings</title>
+</rect>
+<rect x="325.91758462123556" y="188.42197954215666" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>32D: 15 sightings</title>
+</rect>
+<rect x="198.31789573395395" y="319.72531849658463" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>22A: 9 sightings</title>
+</rect>
+<rect x="203.4757956215201" y="373.79612876487437" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>19C: 8 sightings</title>
+</rect>
+<rect x="224.53077931887609" y="466.5472953194823" width="10" height="10" fill="rgb(87, 160, 206)" stroke="#ffffff">
+<title>15G: 18 sightings</title>
+</rect>
+<rect x="172.8459141599286" y="544.2867042318505" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>10F: 15 sightings</title>
+</rect>
+<rect x="425.7817892217827" y="57.780147362519926" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>42E: 6 sightings</title>
+</rect>
+<rect x="209.30727541453422" y="326.62437933314965" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>22B: 12 sightings</title>
+</rect>
+<rect x="53.4728092994218" y="569.0793853548315" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>05A: 9 sightings</title>
+</rect>
+<rect x="389.39794316635584" y="221.44165191129153" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>32H: 4 sightings</title>
+</rect>
+<rect x="389.5691534877341" y="37.294371788179156" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>42C: 10 sightings</title>
+</rect>
+<rect x="402.9638943611962" y="54.381376491512086" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>41D: 10 sightings</title>
+</rect>
+<rect x="277.09219163414895" y="382.8827750848267" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>21G: 11 sightings</title>
+</rect>
+<rect x="145.06224360595309" y="580.7481875360214" width="10" height="10" fill="rgb(67, 145, 198)" stroke="#ffffff">
+<title>07F: 20 sightings</title>
+</rect>
+<rect x="412.0717708826723" y="119.72334501159735" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>38F: 12 sightings</title>
+</rect>
+<rect x="371.1799189159039" y="39.783904065876115" width="10" height="10" fill="rgb(109, 174, 213)" stroke="#ffffff">
+<title>41B: 16 sightings</title>
+</rect>
+<rect x="317.52778233505876" y="109.4409223008894" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>36A: 11 sightings</title>
+</rect>
+<rect x="276.74108201896644" y="181.5197449870103" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>31A: 9 sightings</title>
+</rect>
+<rect x="456.3175365893834" y="69.31972519063297" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>42G: 6 sightings</title>
+</rect>
+<rect x="365.63438789690434" y="115.57644829604985" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>37D: 10 sightings</title>
+</rect>
+<rect x="385.9050650505412" y="122.2359162764854" width="10" height="10" fill="rgb(132, 188, 219)" stroke="#ffffff">
+<title>37E: 14 sightings</title>
+</rect>
+<rect x="229.72783328693941" y="299.91964929248934" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>24B: 1 sightings</title>
+</rect>
+<rect x="157.65121017070277" y="587.8315312087191" width="10" height="10" fill="rgb(109, 174, 213)" stroke="#ffffff">
+<title>07G: 16 sightings</title>
+</rect>
+<rect x="257.98511404741134" y="478.8668310476625" width="10" height="10" fill="rgb(145, 194, 222)" stroke="#ffffff">
+<title>15I: 13 sightings</title>
+</rect>
+<rect x="188.82931283710084" y="370.87760325881527" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>19B: 7 sightings</title>
+</rect>
+<rect x="165.53319709052303" y="475.12199388135315" width="10" height="10" fill="rgb(27, 105, 174)" stroke="#ffffff">
+<title>13D: 25 sightings</title>
+</rect>
+<rect x="316.710544125873" y="130.4473670004055" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>35B: 11 sightings</title>
+</rect>
+<rect x="395.56618097233064" y="69.32617064403401" width="10" height="10" fill="rgb(132, 188, 219)" stroke="#ffffff">
+<title>40D: 14 sightings</title>
+</rect>
+<rect x="345.7496821414369" y="83.02982144522646" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>38B: 7 sightings</title>
+</rect>
+<rect x="470.40378842704155" y="114.73495572672404" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>40I: 3 sightings</title>
+</rect>
+<rect x="81.26958908091714" y="541.2557574737523" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>07B: 15 sightings</title>
+</rect>
+<rect x="352.80141205398405" y="47.065734771248586" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>40A: 10 sightings</title>
+</rect>
+<rect x="52.5656492269342" y="610.0737206066382" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>03B: 21 sightings</title>
+</rect>
+<rect x="230.88737914702943" y="353.85049085390847" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>21D: 12 sightings</title>
+</rect>
+<rect x="110.3275501202052" y="504.96734614498524" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>10B: 9 sightings</title>
+</rect>
+<rect x="359.30893124924853" y="33.93527161543527" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>41A: 7 sightings</title>
+</rect>
+<rect x="106.29729154733991" y="653.3470773798371" width="10" height="10" fill="rgb(97, 167, 210)" stroke="#ffffff">
+<title>02F: 17 sightings</title>
+</rect>
+<rect x="228.14880545091526" y="258.2149829234367" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>26A: 8 sightings</title>
+</rect>
+<rect x="371.59634490298754" y="148.90317865374476" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>35E: 11 sightings</title>
+</rect>
+<rect x="195.16906808695944" y="534.6183669184732" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>11G: 3 sightings</title>
+</rect>
+<rect x="68.10494194876092" y="540.9848474428564" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>07A: 5 sightings</title>
+</rect>
+<rect x="78.7462479126198" y="623.0843082481828" width="10" height="10" fill="rgb(50, 129, 189)" stroke="#ffffff">
+<title>03D: 22 sightings</title>
+</rect>
+<rect x="352.6415386137151" y="143.5121875879768" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>35D: 11 sightings</title>
+</rect>
+<rect x="251.57594873406208" y="425.5527247760454" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>18G: 7 sightings</title>
+</rect>
+<rect x="139.43715193380254" y="596.2444867852348" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>06F: 7 sightings</title>
+</rect>
+<rect x="161.88454018028287" y="550.5419092818514" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>09F: 12 sightings</title>
+</rect>
+<rect x="393.2418901842764" y="110.32608051197663" width="10" height="10" fill="rgb(97, 167, 210)" stroke="#ffffff">
+<title>38E: 17 sightings</title>
+</rect>
+<rect x="386.88330767319854" y="199.80338088605697" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>33G: 5 sightings</title>
+</rect>
+<rect x="371.27769177363024" y="211.6294727379692" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>32G: 5 sightings</title>
+</rect>
+<rect x="89.99132527806907" y="610.9331726018494" width="10" height="10" fill="rgb(87, 160, 206)" stroke="#ffffff">
+<title>04D: 18 sightings</title>
+</rect>
+<rect x="167.05752390310664" y="606.8242760571987" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>06H: 5 sightings</title>
+</rect>
+<rect x="181.56115515306524" y="445.1217756673663" width="10" height="10" fill="rgb(132, 188, 219)" stroke="#ffffff">
+<title>15D: 14 sightings</title>
+</rect>
+<rect x="450.5500633926065" y="117.64294071373992" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>39H: 7 sightings</title>
+</rect>
+<rect x="257.1782527689874" y="385.4610072205065" width="10" height="10" fill="rgb(97, 167, 210)" stroke="#ffffff">
+<title>20F: 17 sightings</title>
+</rect>
+<rect x="173.87668786252848" y="561.3733891484693" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>09G: 10 sightings</title>
+</rect>
+<rect x="98.93999648598394" y="594.5683403936197" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>05D: 11 sightings</title>
+</rect>
+<rect x="277.8790745514735" y="345.67285618053074" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>23F: 5 sightings</title>
+</rect>
+<rect x="341.12184311589425" y="61.35953917815749" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>39A: 4 sightings</title>
+</rect>
+<rect x="119.51593353603396" y="449.78129901091955" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>13A: 9 sightings</title>
+</rect>
+<rect x="180.26299534834908" y="544.8479544798417" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>10G: 21 sightings</title>
+</rect>
+<rect x="155.85752441963717" y="472.70074764675513" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>13C: 9 sightings</title>
+</rect>
+<rect x="312.01704493075675" y="179.88140707410344" width="10" height="10" fill="rgb(77, 153, 202)" stroke="#ffffff">
+<title>32C: 19 sightings</title>
+</rect>
+<rect x="318.4854666859702" y="201.67849205134237" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>31D: 11 sightings</title>
+</rect>
+<rect x="193.502610009016" y="393.8230095711643" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>18C: 11 sightings</title>
+</rect>
+<rect x="406.2160323597503" y="78.27096166966085" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>40E: 7 sightings</title>
+</rect>
+<rect x="134.57141133590574" y="635.1402162037957" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>04G: 6 sightings</title>
+</rect>
+<rect x="188.9039745214223" y="509.39214922497786" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>12F: 21 sightings</title>
+</rect>
+<rect x="257.15882460311315" y="447.1000098310386" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>17H: 2 sightings</title>
+</rect>
+<rect x="124.16411474617848" y="645.431137803761" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>03G: 6 sightings</title>
+</rect>
+<rect x="244.76344734526012" y="476.97153684371347" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>15H: 10 sightings</title>
+</rect>
+<rect x="218.2410410360464" y="486.1568338259151" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>14G: 5 sightings</title>
+</rect>
+<rect x="474.08200643078476" y="69.97579922461719" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>42H: 7 sightings</title>
+</rect>
+<rect x="337.3543713251332" y="75.1708646575027" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>38A: 10 sightings</title>
+</rect>
+<rect x="227.98192494591535" y="331.56748536603686" width="10" height="10" fill="rgb(109, 174, 213)" stroke="#ffffff">
+<title>22C: 16 sightings</title>
+</rect>
+<rect x="388.21265433045664" y="143.1193031361821" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>36F: 12 sightings</title>
+</rect>
+<rect x="174.08903520999618" y="631.8615447206072" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>05I: 8 sightings</title>
+</rect>
+<rect x="188.27245905958847" y="431.23336191621104" width="10" height="10" fill="rgb(77, 153, 202)" stroke="#ffffff">
+<title>16D: 19 sightings</title>
+</rect>
+<rect x="103.73695423527977" y="582.2637029944337" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>06D: 10 sightings</title>
+</rect>
+<rect x="168.02341302179235" y="497.59543087496695" width="10" height="10" fill="rgb(132, 188, 219)" stroke="#ffffff">
+<title>12E: 14 sightings</title>
+</rect>
+<rect x="172.4278521395947" y="458.8985196179751" width="10" height="10" fill="rgb(8, 48, 107)" stroke="#ffffff">
+<title>14D: 32 sightings</title>
+</rect>
+<rect x="243.3832968313182" y="337.0931142527584" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>22D: 7 sightings</title>
+</rect>
+<rect x="82.46897262345553" y="526.3276934148273" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>08A: 9 sightings</title>
+</rect>
+<rect x="70.63508219261759" y="636.7407891837807" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>02D: 8 sightings</title>
+</rect>
+<rect x="146.04988404736093" y="481.2469155099998" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>12C: 4 sightings</title>
+</rect>
+<rect x="150.44118905235476" y="565.2654810768373" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>08F: 8 sightings</title>
+</rect>
+<rect x="137.70084806331045" y="671.1954295773031" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>02H: 6 sightings</title>
+</rect>
+<rect x="292.8771826864036" y="172.8879905616704" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>32B: 10 sightings</title>
+</rect>
+<rect x="103.58015881989076" y="618.4822438187886" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>04E: 12 sightings</title>
+</rect>
+<rect x="132.62236882910372" y="432.31059209007446" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>14A: 10 sightings</title>
+</rect>
+<rect x="99.22757469005622" y="518.9375701768421" width="10" height="10" fill="rgb(77, 153, 202)" stroke="#ffffff">
+<title>09B: 19 sightings</title>
+</rect>
+<rect x="110.3183514194192" y="538.5174816415231" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>08C: 10 sightings</title>
+</rect>
+<rect x="83.2634675784567" y="562.064734952549" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>06B: 9 sightings</title>
+</rect>
+<rect x="356.6999918770539" y="64.0772152852876" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>39B: 7 sightings</title>
+</rect>
+<rect x="62.63464620150468" y="617.4797019927964" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>03C: 4 sightings</title>
+</rect>
+<rect x="376.6584706370067" y="99.71849739012362" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>38D: 10 sightings</title>
+</rect>
+<rect x="119.36819565493045" y="511.0825799245209" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>10C: 8 sightings</title>
+</rect>
+<rect x="346.6722906938113" y="319.85206381127546" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>26I: 8 sightings</title>
+</rect>
+<rect x="34.60244908628114" y="632.3229781403236" width="10" height="10" fill="rgb(16, 89, 161)" stroke="#ffffff">
+<title>01B: 27 sightings</title>
+</rect>
+<rect x="87.3766815262556" y="510.8803501036747" width="10" height="10" fill="rgb(109, 174, 213)" stroke="#ffffff">
+<title>09A: 16 sightings</title>
+</rect>
+<rect x="434.50289683669575" y="148.84127304546018" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>37H: 10 sightings</title>
+</rect>
+<rect x="61.0571465657149" y="557.0788593283388" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>06A: 15 sightings</title>
+</rect>
+<rect x="404.10387436941716" y="232.67681262125865" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>32I: 9 sightings</title>
+</rect>
+<rect x="84.57779750014254" y="645.2979550153558" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>02E: 12 sightings</title>
+</rect>
+<rect x="56.28352459309886" y="596.9524443657975" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>04B: 11 sightings</title>
+</rect>
+<rect x="347.9747871206374" y="223.57919578983373" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>31F: 6 sightings</title>
+</rect>
+<rect x="244.14807169887746" y="318.95693562342683" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>23D: 1 sightings</title>
+</rect>
+<rect x="278.1632133631594" y="202.07553252128625" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>30B: 21 sightings</title>
+</rect>
+<rect x="116.50557539974739" y="624.5566041451129" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>04F: 4 sightings</title>
+</rect>
+<rect x="414.35902685045875" y="215.7054531115956" width="10" height="10" fill="rgb(132, 188, 219)" stroke="#ffffff">
+<title>33I: 14 sightings</title>
+</rect>
+<rect x="353.72203570816396" y="106.88717173420577" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>37C: 9 sightings</title>
+</rect>
+<rect x="308.8607537261419" y="162.9095499648893" width="10" height="10" fill="rgb(87, 160, 206)" stroke="#ffffff">
+<title>33B: 18 sightings</title>
+</rect>
+<rect x="443.1750839348034" y="154.27622352992321" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>37I: 7 sightings</title>
+</rect>
+<rect x="418.0826181899107" y="135.59148038178466" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>37G: 15 sightings</title>
+</rect>
+<rect x="178.75371980549866" y="346.28103452285814" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>20A: 3 sightings</title>
+</rect>
+<rect x="142.9538083347141" y="418.13463862992296" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>15A: 3 sightings</title>
+</rect>
+<rect x="222.80395982997146" y="449.1638930956519" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>16F: 9 sightings</title>
+</rect>
+<rect x="114.05813023891629" y="677.181334685713" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>01G: 7 sightings</title>
+</rect>
+<rect x="339.97914029944434" y="99.96226133711401" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>37B: 11 sightings</title>
+</rect>
+<rect x="155.01718011697716" y="664.1644677816881" width="10" height="10" fill="rgb(145, 194, 222)" stroke="#ffffff">
+<title>03I: 13 sightings</title>
+</rect>
+<rect x="200.9958166480152" y="514.0766460028285" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>12G: 12 sightings</title>
+</rect>
+<rect x="213.62121150813203" y="556.9091486729542" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>10I: 5 sightings</title>
+</rect>
+<rect x="269.39734906987235" y="414.9706753772024" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>19H: 6 sightings</title>
+</rect>
+<rect x="415.7905131055205" y="199.16611539005373" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>34I: 11 sightings</title>
+</rect>
+<rect x="117.84998179012513" y="465.2426082864539" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>12A: 6 sightings</title>
+</rect>
+<rect x="252.79754224018" y="403.08827833261444" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>19F: 10 sightings</title>
+</rect>
+<rect x="216.0776187006368" y="363.7285612224861" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>20C: 9 sightings</title>
+</rect>
+<rect x="379.4467482037993" y="142.02110224682983" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>36E: 5 sightings</title>
+</rect>
+<rect x="294.1492035343154" y="242.07927137769596" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>28D: 8 sightings</title>
+</rect>
+<rect x="255.86984743657638" y="369.4354572623324" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>21E: 5 sightings</title>
+</rect>
+<rect x="417.4762993588002" y="107.49287737878358" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>39F: 9 sightings</title>
+</rect>
+<rect x="238.0400121841576" y="239.30452470377125" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>27A: 3 sightings</title>
+</rect>
+<rect x="209.99980364465378" y="392.8332636141484" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>18D: 5 sightings</title>
+</rect>
+<rect x="358.35972498127546" y="303.46984538980826" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>27I: 9 sightings</title>
+</rect>
+<rect x="249.40167227193137" y="494.86138226130095" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>14I: 7 sightings</title>
+</rect>
+<rect x="128.68450160615564" y="683.7817791916978" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>01H: 4 sightings</title>
+</rect>
+<rect x="323.5885365884674" y="230.49811622061554" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>30E: 4 sightings</title>
+</rect>
+<rect x="146.33074320049954" y="410.2371948238573" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>16A: 9 sightings</title>
+</rect>
+<rect x="164.66636908103112" y="510.00618011289555" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>11E: 11 sightings</title>
+</rect>
+<rect x="318.04512553330915" y="375.01484712877885" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>22I: 3 sightings</title>
+</rect>
+<rect x="386.259688954702" y="48.31264086524672" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>41C: 11 sightings</title>
+</rect>
+<rect x="274.449800671978" y="215.13834780483944" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>29B: 7 sightings</title>
+</rect>
+<rect x="149.64702071908795" y="425.0493328576842" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>15B: 8 sightings</title>
+</rect>
+<rect x="277.464307303103" y="446.1330251542" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>18I: 12 sightings</title>
+</rect>
+<rect x="158.5062710765558" y="490.0255940971039" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>12D: 5 sightings</title>
+</rect>
+<rect x="181.126154918137" y="521.2935203985521" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>11F: 6 sightings</title>
+</rect>
+<rect x="344.6427896024217" y="156.88685149110646" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>34D: 6 sightings</title>
+</rect>
+<rect x="226.92475989889743" y="380.44894068984036" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>20D: 3 sightings</title>
+</rect>
+<rect x="265.89927138532147" y="373.8713553431672" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>21F: 11 sightings</title>
+</rect>
+<rect x="339.11418560457344" y="179.41650227047506" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>33D: 12 sightings</title>
+</rect>
+<rect x="134.37750313561347" y="556.3202008938879" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>08E: 10 sightings</title>
+</rect>
+<rect x="351.0045250431995" y="185.36910748443017" width="10" height="10" fill="rgb(50, 129, 189)" stroke="#ffffff">
+<title>33E: 22 sightings</title>
+</rect>
+<rect x="367.29242553007094" y="231.64731025394252" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>31G: 1 sightings</title>
+</rect>
+<rect x="53.74519295473664" y="632.04710243341" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>02C: 21 sightings</title>
+</rect>
+<rect x="161.32747244566139" y="650.5519093355965" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>04I: 6 sightings</title>
+</rect>
+<rect x="381.08151472422935" y="63.46054732839873" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>40C: 15 sightings</title>
+</rect>
+<rect x="200.5830784447953" y="554.826941526967" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>10H: 8 sightings</title>
+</rect>
+<rect x="313.91060820093765" y="228.31938479325777" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>30D: 2 sightings</title>
+</rect>
+<rect x="347.23283552471514" y="121.1043576516439" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>36C: 10 sightings</title>
+</rect>
+<rect x="216.10507300545882" y="544.9288767491089" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>11I: 9 sightings</title>
+</rect>
+<rect x="64.67821583192" y="650.5198220121918" width="10" height="10" fill="rgb(109, 174, 213)" stroke="#ffffff">
+<title>01D: 16 sightings</title>
+</rect>
+<rect x="286.2250201249637" y="365.1088856027827" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>22G: 8 sightings</title>
+</rect>
+<rect x="438.35203801366316" y="96.62570837806732" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>40G: 8 sightings</title>
+</rect>
+<rect x="47.15189506866423" y="638.6193842255134" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>01C: 12 sightings</title>
+</rect>
+<rect x="188.301018453976" y="601.9538594697364" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>07I: 8 sightings</title>
+</rect>
+<rect x="235.10331134859163" y="489.9239587971437" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>14H: 12 sightings</title>
+</rect>
+<rect x="196.63603558814063" y="586.8506474978617" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>08I: 21 sightings</title>
+</rect>
+<rect x="126.36686564941172" y="461.02118757228226" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>13B: 2 sightings</title>
+</rect>
+<rect x="406.08880507757056" y="192.18996024922347" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>34H: 8 sightings</title>
+</rect>
+<rect x="43.62527429833278" y="581.5550892523039" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>04A: 11 sightings</title>
+</rect>
+<rect x="439.031908858773" y="59.09981622430577" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>42F: 6 sightings</title>
+</rect>
+<rect x="478.72633956751014" y="97.06001758788085" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>41I: 3 sightings</title>
+</rect>
+<rect x="217.56276226352426" y="516.6756964705727" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>12H: 8 sightings</title>
+</rect>
+<rect x="113.58790352805785" y="529.3228393472084" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>09C: 10 sightings</title>
+</rect>
+<rect x="331.9669786954344" y="110.3465127902416" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>36B: 9 sightings</title>
+</rect>
+<rect x="335.3036402744016" y="213.69658211442493" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>31E: 10 sightings</title>
+</rect>
+<rect x="299.21899927519746" y="237.6936154791172" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>29D: 8 sightings</title>
+</rect>
+<rect x="412.07682860176106" y="46.5445671345156" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>42D: 7 sightings</title>
+</rect>
+<rect x="261.5776918822367" y="405.12491165781506" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>19G: 3 sightings</title>
+</rect>
+<rect x="243.37152985215644" y="511.56426704460443" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>13I: 1 sightings</title>
+</rect>
+<rect x="213.82600926174376" y="286.30090423974127" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>24A: 7 sightings</title>
+</rect>
+<rect x="360.2388451815787" y="132.20724431448886" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>36D: 3 sightings</title>
+</rect>
+<rect x="376.51606496235036" y="25.782033206825222" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>42B: 2 sightings</title>
+</rect>
+<rect x="420.42776978259883" y="59.8158019589315" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>41E: 11 sightings</title>
+</rect>
+<rect x="235.0082201999278" y="415.5067271203456" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>18F: 4 sightings</title>
+</rect>
+<rect x="250.23037754816085" y="467.13950937265304" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>16H: 6 sightings</title>
+</rect>
+<rect x="124.85537250247805" y="536.0077952675193" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>09D: 4 sightings</title>
+</rect>
+<rect x="113.91393149009511" y="554.1529264834287" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>07D: 2 sightings</title>
+</rect>
+<rect x="166.24486776246488" y="565.6575454498916" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>08G: 2 sightings</title>
+</rect>
+<rect x="75.83631699065556" y="601.341142435749" width="10" height="10" fill="rgb(50, 129, 189)" stroke="#ffffff">
+<title>04C: 22 sightings</title>
+</rect>
+<rect x="264.90118659868705" y="327.44498297651836" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>23E: 1 sightings</title>
+</rect>
+<rect x="264.53437921590535" y="193.92620841106537" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>30A: 5 sightings</title>
+</rect>
+<rect x="169.238914011673" y="432.0460055490572" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>15C: 8 sightings</title>
+</rect>
+<rect x="161.9453774721768" y="408.69786965464004" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>16B: 4 sightings</title>
+</rect>
+<rect x="101.80590662286906" y="487.6260479594673" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>11A: 5 sightings</title>
+</rect>
+<rect x="413.407116969255" y="152.25835335092975" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>36G: 2 sightings</title>
+</rect>
+<rect x="164.6699150525905" y="451.0700970657735" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>14C: 3 sightings</title>
+</rect>
+<rect x="294.74261805249387" y="384.3695793139558" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>21H: 6 sightings</title>
+</rect>
+<rect x="135.90286606838933" y="618.8473976948071" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>05G: 6 sightings</title>
+</rect>
+<rect x="112.26366600588395" y="642.2471344711939" width="10" height="10" fill="rgb(58, 137, 194)" stroke="#ffffff">
+<title>03F: 21 sightings</title>
+</rect>
+<rect x="485" y="82.896253695812" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>42I: 3 sightings</title>
+</rect>
+<rect x="142.34263445893728" y="437.3662844313395" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>14B: 11 sightings</title>
+</rect>
+<rect x="25" y="626.5254012343856" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>01A: 11 sightings</title>
+</rect>
+<rect x="204.07098076094115" y="574.6455522625204" width="10" height="10" fill="rgb(109, 174, 213)" stroke="#ffffff">
+<title>09I: 16 sightings</title>
+</rect>
+<rect x="268.0334908323836" y="438.6336688883128" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>18H: 5 sightings</title>
+</rect>
+<rect x="241.65873094358003" y="253.65737024125474" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>26B: 1 sightings</title>
+</rect>
+<rect x="362.65560492826563" y="296.1003881893045" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>28I: 2 sightings</title>
+</rect>
+<rect x="89.59170224161349" y="664.6599576278959" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>01F: 8 sightings</title>
+</rect>
+<rect x="391.3709901394349" y="246.36360581321355" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>31I: 4 sightings</title>
+</rect>
+<rect x="156.52209382245928" y="392.76282564320155" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>17A: 4 sightings</title>
+</rect>
+<rect x="144.30593512491743" y="659.3532913058965" width="10" height="10" fill="rgb(145, 194, 222)" stroke="#ffffff">
+<title>03H: 13 sightings</title>
+</rect>
+<rect x="25.81318280991017" y="615.9632046725524" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>02A: 15 sightings</title>
+</rect>
+<rect x="382.2977723151162" y="253.48058756682963" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>30I: 7 sightings</title>
+</rect>
+<rect x="146.22726429136392" y="540.4199046955317" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>09E: 7 sightings</title>
+</rect>
+<rect x="386.4851501925165" y="84.88907427764578" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>39D: 10 sightings</title>
+</rect>
+<rect x="360.70689124158974" y="169.8231897876722" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>34E: 2 sightings</title>
+</rect>
+<rect x="194.3638200348423" y="414.8076501823208" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>17D: 7 sightings</title>
+</rect>
+<rect x="188.93836502174418" y="329.0827375678618" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>21A: 9 sightings</title>
+</rect>
+<rect x="211.05074888179877" y="498.60857971653866" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>13G: 4 sightings</title>
+</rect>
+<rect x="379.60382828898275" y="153.52084663520552" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>35F: 4 sightings</title>
+</rect>
+<rect x="449.53186090691935" y="143.23542521573165" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>38I: 6 sightings</title>
+</rect>
+<rect x="192.5269907705259" y="570.0320158629598" width="10" height="10" fill="rgb(120, 181, 216)" stroke="#ffffff">
+<title>09H: 15 sightings</title>
+</rect>
+<rect x="293.9978699994751" y="203.028826142858" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>30C: 3 sightings</title>
+</rect>
+<rect x="233.4307648058233" y="395.06330080637116" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>19E: 5 sightings</title>
+</rect>
+<rect x="128.95539910579544" y="543.0092031647143" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>08D: 12 sightings</title>
+</rect>
+<rect x="145.5746232722782" y="646.7658651036656" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>04H: 6 sightings</title>
+</rect>
+<rect x="218.20888581407607" y="313.317727561886" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>23B: 7 sightings</title>
+</rect>
+<rect x="267.15779541679404" y="389.3783687124488" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>20G: 6 sightings</title>
+</rect>
+<rect x="242.37044821214468" y="440.17476080031025" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>17G: 5 sightings</title>
+</rect>
+<rect x="399.0865006252057" y="170.94444985562328" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>35G: 3 sightings</title>
+</rect>
+<rect x="147.93635518116713" y="676.0129920181874" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>02I: 4 sightings</title>
+</rect>
+<rect x="140.0179191814723" y="515.0090407197566" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>10D: 6 sightings</title>
+</rect>
+<rect x="271.44701255011756" y="452.1091285280765" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>17I: 5 sightings</title>
+</rect>
+<rect x="365.0769654580977" y="25" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>42A: 2 sightings</title>
+</rect>
+<rect x="317.4118305108796" y="138.79715604452124" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>34B: 4 sightings</title>
+</rect>
+<rect x="169.44435814458103" y="402.69174313507517" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>17B: 6 sightings</title>
+</rect>
+<rect x="124.84488844210136" y="492.758938757227" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>11C: 1 sightings</title>
+</rect>
+<rect x="290.99866379773215" y="146.78882659245193" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>33A: 5 sightings</title>
+</rect>
+<rect x="288.4274310893141" y="185.08717401696515" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>31B: 7 sightings</title>
+</rect>
+<rect x="341.8689285509592" y="335.95662119334827" width="10" height="10" fill="rgb(167, 205, 229)" stroke="#ffffff">
+<title>25I: 11 sightings</title>
+</rect>
+<rect x="323.30899120227645" y="93.85461607162497" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>37A: 3 sightings</title>
+</rect>
+<rect x="77.34583280253756" y="658.288730341428" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>01E: 8 sightings</title>
+</rect>
+<rect x="299.60110235533335" y="375.7188769414308" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>22H: 4 sightings</title>
+</rect>
+<rect x="298.63165394667385" y="135.0230197872844" width="10" height="10" fill="rgb(195, 219, 238)" stroke="#ffffff">
+<title>34A: 8 sightings</title>
+</rect>
+<rect x="177.5442658048915" y="357.34909001360194" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>19A: 6 sightings</title>
+</rect>
+<rect x="87.89198023132802" y="568.9030466723052" width="10" height="10" fill="rgb(156, 200, 226)" stroke="#ffffff">
+<title>06C: 12 sightings</title>
+</rect>
+<rect x="96.04043173911805" y="559.4606801627609" width="10" height="10" fill="rgb(187, 215, 235)" stroke="#ffffff">
+<title>07C: 9 sightings</title>
+</rect>
+<rect x="70.98325741448869" y="578.3495994015042" width="10" height="10" fill="rgb(177, 210, 232)" stroke="#ffffff">
+<title>05B: 10 sightings</title>
+</rect>
+<rect x="204.22876298925306" y="304.96719632991875" width="10" height="10" fill="rgb(216, 231, 245)" stroke="#ffffff">
+<title>23A: 5 sightings</title>
+</rect>
+<rect x="115.19614085794268" y="662.0427102485627" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>02G: 7 sightings</title>
+</rect>
+<rect x="422.9513271000677" y="174.54731746268737" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>35H: 2 sightings</title>
+</rect>
+<rect x="118.38316415012063" y="590.3917872376231" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>06E: 6 sightings</title>
+</rect>
+<rect x="452.5448027136998" y="81.17896923453537" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>41G: 2 sightings</title>
+</rect>
+<rect x="458.3869515391846" y="111.91102158424226" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>40H: 2 sightings</title>
+</rect>
+<rect x="459.1027151199873" y="124.22695159257071" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>39I: 4 sightings</title>
+</rect>
+<rect x="325.13907047297835" y="365.7287450209264" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>23I: 4 sightings</title>
+</rect>
+<rect x="300.30681045033884" y="189.44157640382468" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>31C: 4 sightings</title>
+</rect>
+<rect x="258.43643739282" y="205.74950288670752" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>29A: 4 sightings</title>
+</rect>
+<rect x="251.16372912218117" y="339.0056614079214" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>22E: 2 sightings</title>
+</rect>
+<rect x="436.62524390331396" y="65.4401895107815" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>41F: 2 sightings</title>
+</rect>
+<rect x="260.6362190308049" y="231.2099695104062" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>28B: 3 sightings</title>
+</rect>
+<rect x="427.48832587760006" y="179.6073836951477" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>35I: 3 sightings</title>
+</rect>
+<rect x="334.79721617695327" y="348.0098671954895" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>24I: 1 sightings</title>
+</rect>
+<rect x="315.27115878983665" y="366.7858060379043" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>23H: 1 sightings</title>
+</rect>
+<rect x="330.3856599898066" y="148.60041275741133" width="10" height="10" fill="rgb(210, 227, 243)" stroke="#ffffff">
+<title>34C: 6 sightings</title>
+</rect>
+<rect x="401.2542138084949" y="92.05534818671492" width="10" height="10" fill="rgb(203, 223, 241)" stroke="#ffffff">
+<title>39E: 7 sightings</title>
+</rect>
+<rect x="139.17888921265816" y="685" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>01I: 4 sightings</title>
+</rect>
+<rect x="218.0778866241024" y="396.9832845915019" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>18E: 1 sightings</title>
+</rect>
+<rect x="250.37042680885875" y="237.27581632112575" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>27B: 2 sightings</title>
+</rect>
+<rect x="394.44038700464444" y="181.91917950239372" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>34G: 2 sightings</title>
+</rect>
+<rect x="148.52874222693455" y="627.4390259866946" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>05H: 1 sightings</title>
+</rect>
+<rect x="426.89885808999725" y="86.30906968568812" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>40F: 3 sightings</title>
+</rect>
+<rect x="374.41091838352986" y="258.3942583237612" width="10" height="10" fill="rgb(222, 235, 247)" stroke="#ffffff">
+<title>30H: 4 sightings</title>
+</rect>
+<rect x="157.3316260715825" y="531.1291219284785" width="10" height="10" fill="rgb(228, 239, 249)" stroke="#ffffff">
+<title>10E: 3 sightings</title>
+</rect>
+<rect x="233.646159226418" y="268.44354347480606" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>25B: 2 sightings</title>
+</rect>
+<rect x="245.483629790178" y="385.54306247129733" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>20E: 2 sightings</title>
+</rect>
+<rect x="435.80633913382394" y="137.21579980547162" width="10" height="10" fill="rgb(235, 243, 251)" stroke="#ffffff">
+<title>38H: 2 sightings</title>
+</rect>
+<rect x="338.88092437354703" y="229.22027316503375" width="10" height="10" fill="rgb(241, 247, 253)" stroke="#ffffff">
+<title>30F: 1 sightings</title>
+</rect>
+</g>
+</svg>
+</g>
+<g id="distribution">
+<svg x="0" y="0" width="900" height="560" viewBox="0,0,900,520">
+<g fill="none">
+<path d="M38,249.50462487153132C239.5,249.50462487153132,239.5,200.77903391572457,441,200.77903391572457" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="126.09660842754369">
+</path>
+<path d="M38,322.896197327852C239.5,322.896197327852,239.5,443.66906474820155,441,443.66906474820155" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="20.686536485097637">
+</path>
+<path d="M38,334.1521068859198C239.5,334.1521068859198,239.5,490.8735868448099,441,490.8735868448099" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="1.8252826310380268">
+</path>
+<path d="M38,416.26515930113055C239.5,416.26515930113055,239.5,327.0277492291881,441,327.0277492291881" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="126.40082219938336">
+</path>
+<path d="M38,485.6258992805756C239.5,485.6258992805756,239.5,460.1726618705037,441,460.1726618705037" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="12.32065775950668">
+</path>
+<path d="M38,495.8931140801645C239.5,495.8931140801645,239.5,495.8931140801645,441,495.8931140801645" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="8.213771839671121">
+</path>
+<path d="M38,150.27954779033917C239.5,150.27954779033917,239.5,420.77697841726626,441,420.77697841726626" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="25.09763617677287">
+</path>
+<path d="M38,78.86536485097636C239.5,78.86536485097636,239.5,78.86536485097636,441,78.86536485097636" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="117.73072970195273">
+</path>
+<path d="M38,165.64234326824257C239.5,165.64234326824257,239.5,487.1469681397739,441,487.1469681397739" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="5.6279547790339155">
+</path>
+<path d="M459,338.1315519013361C660.5,338.1315519013361,660.5,410.89003083247695,862,410.89003083247695" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="104.19321685508736">
+</path>
+<path d="M459,153.0174717368962C660.5,153.0174717368962,660.5,153.0174717368962,862,153.0174717368962" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="266.0349434737924">
+</path>
+<path d="M459,430.13155190133614C660.5,430.13155190133614,660.5,307.9383350462487,862,307.9383350462487" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="43.80678314491264">
+</path>
+<path d="M459,459.18396711202473C660.5,459.18396711202473,660.5,470.1356628982529,862,470.1356628982529" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="14.298047276464544">
+</path>
+<path d="M459,489.808838643371C660.5,489.808838643371,660.5,335.3175745118191,862,335.3175745118191" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="10.95169578622816">
+</path>
+<path d="M459,497.6423432682426C660.5,497.6423432682426,660.5,479.64234326824266,862,479.64234326824266" stroke="#b8c0c8" stroke-opacity="0.45" stroke-width="4.715313463514903">
+</path>
+</g>
+<g>
+<g>
+<rect x="20" y="20" height="148.45632065775948" width="18" fill="#9aa3ad" stroke="#666">
+</rect>
+<text x="46" y="94.22816032887974" dy="0.35em" text-anchor="start" font-size="13" fill="#333">South</text>
+</g>
+<g>
+<rect x="20" y="186.45632065775948" height="148.6084275436794" width="18" fill="#9aa3ad" stroke="#666">
+</rect>
+<text x="46" y="260.76053442959915" dy="0.35em" text-anchor="start" font-size="13" fill="#333">Middle</text>
+</g>
+<g>
+<rect x="20" y="353.0647482014389" height="146.93525179856107" width="18" fill="#9aa3ad" stroke="#666">
+</rect>
+<text x="46" y="426.5323741007194" dy="0.35em" text-anchor="start" font-size="13" fill="#333">North</text>
+</g>
+<g>
+<rect x="441" y="20" height="370.2281603288798" width="18" fill="#b0b0b0" stroke="#666">
+</rect>
+<text x="467" y="205.1140801644399" dy="0.35em" text-anchor="start" font-size="13" fill="#333">Gray</text>
+</g>
+<g>
+<rect x="441" y="408.2281603288798" height="58.10483042137713" width="18" fill="#d67a2c" stroke="#666">
+</rect>
+<text x="467" y="437.2805755395684" dy="0.35em" text-anchor="start" font-size="13" fill="#333">Cinnamon</text>
+</g>
+<g>
+<rect x="441" y="484.33299075025695" height="15.667009249743046" width="18" fill="#222222" stroke="#666">
+</rect>
+<text x="467" y="492.1664953751285" dy="0.35em" text-anchor="start" font-size="13" fill="#333">Black</text>
+</g>
+<g>
+<rect x="862" y="19.999999999999996" height="320.79342240493327" width="18" fill="#7f8fa6" stroke="#666">
+</rect>
+<text x="854" y="180.39671120246663" dy="0.35em" text-anchor="end" font-size="13" fill="#333">Ground Plane</text>
+</g>
+<g>
+<rect x="862" y="358.79342240493327" height="123.20657759506685" width="18" fill="#aeb8c2" stroke="#666">
+</rect>
+<text x="854" y="420.3967112024667" dy="0.35em" text-anchor="end" font-size="13" fill="#333">Above Ground</text>
+</g>
+<g>
+<rect x="862" y="500" height="0" width="18" fill="#cfcfcf" stroke="#666">
+</rect>
+<text x="854" y="500" dy="0.35em" text-anchor="end" font-size="13" fill="#333">Unknown</text>
+</g>
+</g>
+<text x="450" y="16" text-anchor="middle" font-size="18" font-weight="700">Area → Fur Color → Location</text>
+</svg>
+</g>
+</svg>
